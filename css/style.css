@@ -1,13 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
-.container{
+
+.container {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -15,25 +15,31 @@
     background: #f0f2f5;
     padding: 0 15px;
 }
-.facebook-page{
+
+/* Alterado para FriendBook */
+.friendbook-page {
     display: flex;
     align-items: center;
     justify-content: space-between;
     max-width: 1000px;
     width: 100%;
 }
-.facebook-page .text{
+
+.friendbook-page .text {
     margin-bottom: 90px;
 }
-.facebook-page h1{
+
+.friendbook-page h1 {
     font-size: 4rem;
-    color: #1877f2;
+    color: #2563eb; /* Azul diferente */
     margin-bottom: 10px;
 }
-.facebook-page p{
-    font-size: 1.70rem;
+
+.friendbook-page p {
+    font-size: 1.7rem;
 }
-form{
+
+form {
     display: flex;
     flex-direction: column;
     max-width: 400px;
@@ -44,7 +50,8 @@ form{
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1),
                 0 8px 16px rgba(0, 0, 0, 0.1);
 }
-form input{
+
+form input {
     height: 55px;
     width: 100%;
     padding: 0 15px;
@@ -53,86 +60,102 @@ form input{
     font-size: 1rem;
     margin-bottom: 15px;
 }
-form input:focus{
+
+form input:focus {
     outline: none;
-    border-color: #1877f2;
+    border-color: #2563eb;
 }
-::placeholder{
+
+::placeholder {
     color: #777;
     font-size: 1.063rem;
 }
-.login-link{
+
+.login-link {
     display: flex;
     flex-direction: column;
     text-align: center;
     gap: 15px;
 }
-.login-link .login-btn{
+
+.login-link .login-btn {
     padding: 15px 0;
     outline: none;
     border: none;
     font-size: 1rem;
     font-weight: 600;
-    background: #1877f2;
+    background: #2563eb;
     border-radius: 6px;
     color: #fff;
     cursor: pointer;
     transition: 0.2s ease;
 }
-.login-link .login-btn:hover{
-    background: #0d65d9;
+
+.login-link .login-btn:hover {
+    background: #1e4ed8;
 }
-form a{
+
+form a {
     text-decoration: none;
 }
-.login-link .forgot-password{
-    color: #1877f2;
+
+.login-link .forgot-password {
+    color: #2563eb;
     font-size: 0.875rem;
 }
-.login-link .forgot-password:hover{
+
+.login-link .forgot-password:hover {
     text-decoration: underline;
 }
-hr{
+
+hr {
     border: none;
     height: 1px;
     background: #ccc;
-    margin-bottom: 20px;
-    margin-top: 20px;
+    margin: 20px 0;
 }
-.create-account{
+
+.create-account {
     margin-top: 25px;
     text-align: center;
     margin-bottom: 20px;
 }
-.create-account a{
+
+.create-account a {
     padding: 15px 20px;
-    background: #42b72a;
+    background: #16a34a;
     border-radius: 6px;
     color: #fff;
     font-size: 1.063rem;
     font-weight: 600;
     transition: 0.2s ease;
 }
-.create-account a:hover{
-    background: #3ba626;
+
+.create-account a:hover {
+    background: #15803d;
 }
+
 @media (max-width: 900px) {
-    .facebook-page{
+    .friendbook-page {
         flex-direction: column;
         text-align: center;
     }
-    .facebook-page .text{
+
+    .friendbook-page .text {
         margin-bottom: 30px;
     }
 }
+
 @media (max-width: 460px) {
-    .facebook-page h1 {
-       font-size: 3.5rem; 
+    .friendbook-page h1 {
+        font-size: 3.5rem;
     }
-    .facebook-page p{
-      font-size: 1.3rem;  
+
+    .friendbook-page p {
+        font-size: 1.3rem;
     }
-    form{
+
+    form {
         padding: 15px;
     }
 }
